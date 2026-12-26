@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Magnitude and Phase Oracle Examples</title>
+		<style>
+			body{zoom: 0.8;}
+			table{width: 30%;}
+			th{text-align: center;}
+			th.left{text-align: left;}
+			td.text{white-space: nowrap;}
+			td.note{min-width: 20em;}
+			p, li{max-width: 60em;}
+		</style>
+	</head>
+	<body>
+		<h1>Magnitude and Phase Oracle Examples</h1>
+		<p>
+			Each row contains one utterance in four versions. The two oracles combine the magnitude and the phase of the short-time Fourier transform of the clean and the noisy signal.
+		</p>
+		<ul>
+			<li>Magnitude oracle: clean magnitude and noisy phase.</li>
+			<li>Phase oracle: noisy magnitude and clean phase.</li>
+		</ul>
+		<table>
+			<tr>
+				<th class="left">Utterance</th>
+				<th class="left">Speaker</th>
+				<th class="left">Noise Type</th>
+				<th class="left">Input SNR</th>
+				<th>Clean</th>
+				<th>Noisy</th>
+				<th>Magnitude Oracle<br>(clean magnitude, noisy phase)</th>
+				<th>Phase Oracle<br>(noisy magnitude, clean phase)</th>
+				<th class="left">What to Compare</th>
+			</tr>
+			<tr>
+				<td class="text">p243_021</td>
+				<td class="text">Male</td>
+				<td class="text">Meeting</td>
+				<td class="text">0 dB</td>
+				<td>
+					<audio controls aria-label="p243_021, clean">
+						<source src="phase_examples_CH4_2/example_clean_p243_021.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p243_021, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p243_021.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p243_021, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p243_021.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p243_021, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p243_021.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td class="note">Utterance of the figure in the dissertation. Compare the voice in the magnitude oracle with the clean version, and the voice in the phase oracle with the noisy version.</td>
+			</tr>
+			<tr>
+				<td class="text">p232_160</td>
+				<td class="text">Male</td>
+				<td class="text">Living room</td>
+				<td class="text">2.5 dB</td>
+				<td>
+					<audio controls aria-label="p232_160, clean">
+						<source src="phase_examples_CH4_2/example_clean_p232_160.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p232_160, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p232_160.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p232_160, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p232_160.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p232_160, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p232_160.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td class="note">Compare the long voiced passage between about 1 s and 2 s in the magnitude oracle with the same passage in the clean version.</td>
+			</tr>
+			<tr>
+				<td class="text">p257_150</td>
+				<td class="text">Female</td>
+				<td class="text">Cafe</td>
+				<td class="text">7.5 dB</td>
+				<td>
+					<audio controls aria-label="p257_150, clean">
+						<source src="phase_examples_CH4_2/example_clean_p257_150.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p257_150, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p257_150.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p257_150, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p257_150.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p257_150, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p257_150.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td class="note">Compare the pitch of the voice in the phase oracle with the noisy version.</td>
+			</tr>
+			<tr>
+				<td class="text">p257_364</td>
+				<td class="text">Female</td>
+				<td class="text">Bus</td>
+				<td class="text">17.5 dB</td>
+				<td>
+					<audio controls aria-label="p257_364, clean">
+						<source src="phase_examples_CH4_2/example_clean_p257_364.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p257_364, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p257_364.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p257_364, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p257_364.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td>
+					<audio controls aria-label="p257_364, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p257_364.wav" type="audio/wav">
+					</audio>
+				</td>
+				<td class="note">Contrast example with weak noise. The signals of all four versions are close to each other.</td>
+			</tr>
+		</table>
+		<h2>Notes</h2>
+		<ul>
+			<li>The levels are not matched. The noisy version and the phase oracle contain the noise and are up to 2.4 dB louder than the clean version.</li>
+			<li>Utterance p243_021 is from the training part of the corpus. The other three utterances are from the test part.</li>
+			<li>The notes in the last column suggest what to compare. They are not results of a listening test.</li>
+		</ul>
+		<h2>Data Source</h2>
+		<p>
+			The clean and noisy recordings are from the VoiceBank+DEMAND corpus: C. Valentini-Botinhao, "Noisy speech database for training speech enhancement algorithms and TTS models," University of Edinburgh, School of Informatics, Centre for Speech Technology Research (CSTR), 2017, <a href="https://doi.org/10.7488/ds/2117">https://doi.org/10.7488/ds/2117</a>. The corpus is described in C. Valentini-Botinhao, X. Wang, S. Takaki, and J. Yamagishi, "Speech Enhancement for a Noise-Robust Text-to-Speech Synthesis System using Deep Recurrent Neural Networks," in Proc. Interspeech, 2016.
+		</p>
+		<p>
+			The corpus is licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>. Changes: the recordings are provided here at a sampling rate of 16 kHz instead of 48 kHz, and the two oracle versions were generated from the clean and noisy recordings.
+		</p>
+	</body>
+</html>
