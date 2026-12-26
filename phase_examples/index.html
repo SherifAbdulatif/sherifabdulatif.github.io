@@ -2,166 +2,200 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8">
-		<title>Magnitude and Phase Examples</title>
+		<title>Magnitude and Phase Oracle Examples</title>
 		<style>
 			body{zoom: 0.8;}
 			table{width: 30%;}
 			th{text-align: center;}
-			th:first-child{text-align: left;}
-			td:first-child{white-space: nowrap;}
+			th.left{text-align: left;}
+			td.text{white-space: nowrap;}
+			td.note{min-width: 20em;}
+			p, li{max-width: 60em;}
 		</style>
 	</head>
 	<body>
-		<h1>Magnitude and Phase Examples</h1>
+		<h1>Magnitude and Phase Oracle Examples</h1>
+		<p>
+			Each row contains one utterance from the <a href="https://doi.org/10.7488/ds/2117">VoiceBank+DEMAND corpus</a> (Valentini-Botinhao et al., <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) in four versions. The two oracles combine the magnitude and the phase of the short-time Fourier transform of the clean and the noisy signal.
+		</p>
+		<ul>
+			<li>Magnitude oracle: clean magnitude and noisy phase.</li>
+			<li>Phase oracle: noisy magnitude and clean phase.</li>
+		</ul>
 		<table>
 			<tr>
-				<th>Utterance (Noise Type, SNR)</th>
-				<th>Clean magnitude + clean phase</th>
-				<th>Clean magnitude + noisy phase</th>
-				<th>Noisy magnitude + clean phase</th>
-				<th>Noisy magnitude + noisy phase</th>
+				<th class="left">Utterance</th>
+				<th class="left">Speaker</th>
+				<th class="left">Noise Type</th>
+				<th class="left">Input SNR</th>
+				<th>Clean</th>
+				<th>Noisy</th>
+				<th>Magnitude Oracle<br>(clean magnitude, noisy phase)</th>
+				<th>Phase Oracle<br>(noisy magnitude, clean phase)</th>
+				<th class="left">What to Compare</th>
 			</tr>
 			<tr>
-				<td>p259_230 (Restaurant, 0 dB)</td>
+				<td class="text">p259_230</td>
+				<td class="text">Male</td>
+				<td class="text">Restaurant</td>
+				<td class="text">0 dB</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p259_230_clean_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p259_230, clean">
+						<source src="phase_examples_CH4_2/example_clean_p259_230.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p259_230_clean_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p259_230, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p259_230.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p259_230_noisy_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p259_230, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p259_230.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p259_230_noisy_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p259_230, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p259_230.wav" type="audio/wav">
 					</audio>
 				</td>
+				<td class="note">Compare the voice between about 1.2 s and 2.2 s in the magnitude oracle with the same passage in the clean version, and in the phase oracle with the same passage in the noisy version.</td>
 			</tr>
 			<tr>
-				<td>p270_040 (Traffic, 0 dB)</td>
+				<td class="text">p270_040</td>
+				<td class="text">Male</td>
+				<td class="text">Traffic</td>
+				<td class="text">0 dB</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p270_040_clean_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p270_040, clean">
+						<source src="phase_examples_CH4_2/example_clean_p270_040.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p270_040_clean_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p270_040, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p270_040.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p270_040_noisy_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p270_040, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p270_040.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p270_040_noisy_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p270_040, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p270_040.wav" type="audio/wav">
 					</audio>
 				</td>
+				<td class="note">Compare the voice between about 1.1 s and 2.1 s in the magnitude oracle with the same passage in the clean version, and in the phase oracle with the same passage in the noisy version.</td>
 			</tr>
 			<tr>
-				<td>p232_328 (Living Room, 2.5 dB)</td>
+				<td class="text">p232_328</td>
+				<td class="text">Male</td>
+				<td class="text">Living room</td>
+				<td class="text">2.5 dB</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p232_328_clean_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p232_328, clean">
+						<source src="phase_examples_CH4_2/example_clean_p232_328.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p232_328_clean_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p232_328, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p232_328.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p232_328_noisy_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p232_328, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p232_328.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p232_328_noisy_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p232_328, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p232_328.wav" type="audio/wav">
 					</audio>
 				</td>
+				<td class="note">Compare the voice between about 1.5 s and 2.5 s in the magnitude oracle with the same passage in the clean version, and in the phase oracle with the same passage in the noisy version.</td>
 			</tr>
 			<tr>
-				<td>p231_034 (Speech-Shaped Noise, 0 dB)</td>
+				<td class="text">p231_034</td>
+				<td class="text">Female</td>
+				<td class="text">Speech-shaped noise</td>
+				<td class="text">0 dB</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p231_034_clean_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p231_034, clean">
+						<source src="phase_examples_CH4_2/example_clean_p231_034.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p231_034_clean_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p231_034, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p231_034.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p231_034_noisy_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p231_034, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p231_034.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p231_034_noisy_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p231_034, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p231_034.wav" type="audio/wav">
 					</audio>
 				</td>
+				<td class="note">Compare the voice between about 1.0 s and 2.0 s in the magnitude oracle with the same passage in the clean version, and in the phase oracle with the same passage in the noisy version.</td>
 			</tr>
 			<tr>
-				<td>p243_021 (Meeting, 0 dB)</td>
+				<td class="text">p243_021</td>
+				<td class="text">Male</td>
+				<td class="text">Meeting</td>
+				<td class="text">0 dB</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p243_021_clean_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p243_021, clean">
+						<source src="phase_examples_CH4_2/example_clean_p243_021.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p243_021_clean_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p243_021, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p243_021.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p243_021_noisy_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p243_021, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p243_021.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p243_021_noisy_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p243_021, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p243_021.wav" type="audio/wav">
 					</audio>
 				</td>
+				<td class="note">Utterance of the figure in the dissertation. Compare the voice between about 1.1 s and 2.1 s in the magnitude oracle with the same passage in the clean version, and in the phase oracle with the same passage in the noisy version.</td>
 			</tr>
 			<tr>
-				<td>p232_160 (Living Room, 2.5 dB)</td>
+				<td class="text">p232_160</td>
+				<td class="text">Male</td>
+				<td class="text">Living room</td>
+				<td class="text">2.5 dB</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p232_160_clean_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p232_160, clean">
+						<source src="phase_examples_CH4_2/example_clean_p232_160.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p232_160_clean_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p232_160, noisy">
+						<source src="phase_examples_CH4_2/example_noisy_p232_160.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p232_160_noisy_mag_clean_phase.wav" type="audio/wav">
+					<audio controls aria-label="p232_160, magnitude oracle">
+						<source src="phase_examples_CH4_2/example_magnitude_oracle_p232_160.wav" type="audio/wav">
 					</audio>
 				</td>
 				<td>
-					<audio controls>
-						<source src="phase_examples_CH4_2/p232_160_noisy_mag_noisy_phase.wav" type="audio/wav">
+					<audio controls aria-label="p232_160, phase oracle">
+						<source src="phase_examples_CH4_2/example_phase_oracle_p232_160.wav" type="audio/wav">
 					</audio>
 				</td>
+				<td class="note">Compare the long voiced passage between about 1 s and 2 s in the magnitude oracle with the same passage in the clean version.</td>
 			</tr>
 		</table>
-		<p>
-			<small>The levels are not matched. The data are from <a href="https://doi.org/10.7488/ds/2117">VoiceBank+DEMAND</a> (Valentini-Botinhao et al., University of Edinburgh, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), downsampled to 16 kHz and recombined. The utterances are from the training and test sets.</small>
-		</p>
 	</body>
 </html>
